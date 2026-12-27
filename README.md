@@ -1,5 +1,9 @@
 # Stack Pals
 
+**[Play it](https://maverick-jackson.github.io/stack-pals/)**
+
+![A block buddy for the number 234](docs/screenshot.png)
+
 A counting game for little kids. Pick a number from 0 to one million and meet the block buddy made of
 that many blocks. Tap the buddy to hear its name, count along block by block, or hit Surprise.
 
@@ -20,4 +24,8 @@ npm test
 npm run build
 ```
 
-Pushing to `main` runs the tests, builds, and deploys to GitHub Pages.
+Pushing to `main` runs the tests, builds, and deploys to GitHub Pages. More in [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## License
+
+[MIT](LICENSE) for the code and artwork. The Proto Node Labs name and logo in `packages/pnl-brand` are not included.
