@@ -1,6 +1,6 @@
 # Stack Pals
 
-**[Play it](https://maverick-jackson.github.io/stack-pals/)**
+**[Play it](https://kestrium.github.io/stack-pals/)**
 
 ![A block buddy for the number 234](docs/screenshot.png)
 
